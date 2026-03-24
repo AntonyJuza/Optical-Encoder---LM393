@@ -1,0 +1,11 @@
+optical_encoder_node:
+  ros__parameters:
+    # GPIO pins for 2 front optical encoders
+    encoder_pins: [17, 18]  # Adjust based on your wiring
+    
+    # Encoder parameters
+    pulses_per_revolution: 20  # LM393 typical value
+    
+    # Robot measurements
+    wheel_radius: 0.05  # meters
+    publish_rate: 50.0  # Hz
